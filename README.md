@@ -54,3 +54,83 @@ Nothing fancy. Just the beginnings.
 </div>
 
 ---
+
+### ♡ Memory Lane
+
+*Every language, a different chapter. Every error, a little lesson.*
+
+<table>
+<tr>
+<td width="15%" align="center">
+<img src="https://skillicons.dev/icons?i=c&theme=dark" width="65"/>
+</td>
+<td>
+
+**Chapter I — The C Diaries**
+
+Where it all began. The first loops, the first arrays,
+and the beginning of my complicated relationship with semicolons.
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=java&theme=dark" width="65"/>
+</td>
+<td>
+
+**Chapter II — The Java Era ♡**
+
+The chapter that stole my heart.
+Somewhere between classes, objects, and inheritance,
+programming became something I genuinely loved.
+
+<img src="https://img.shields.io/badge/Personal_Favourite-Always_Java-BE185D?style=flat-square&labelColor=301522" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="65"/>
+</td>
+<td>
+
+**Chapter III — The C++ Chronicles**
+
+A familiar language with unfamiliar complications.
+Another chapter, another adventure, another reason to debug.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<i>Three languages. Countless errors. One favourite. ♡</i>
+
+</div>
+
+---
+
+<div align="center">
+
+### ♡ Until the next chapter...
+
+<i>The code may not have aged well, but the programmer did.</i>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Memories-Preserved-BE185D?style=for-the-badge&labelColor=301522" />
+<img src="https://img.shields.io/badge/Character_Development-Unlocked-DB2777?style=for-the-badge&labelColor=301522" />
+
+<br><br>
+
+<b>Dear younger me, we actually survived this</b>
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:110C14,100:BE185D&height=130&section=footer" />
+
+</div>
